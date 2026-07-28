@@ -108,3 +108,13 @@ La app muestra una tarjeta de perfil con:
 
 \- React Native
 
+
+
+
+
+\## Captura de pantalla
+
+
+
+!\[Tarjeta de perfil](./screenshots/perfil.png)
+

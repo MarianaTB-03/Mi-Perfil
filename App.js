@@ -9,7 +9,7 @@ export default function App() {
       <View style={styles.card}>
         <Image
           style={styles.avatar}
-          source={{ uri: 'https://i.pravatar.cc/150?img=12' }}
+          source={{ uri: 'https://i.pinimg.com/736x/ef/29/bd/ef29bd59748c7e10dc48603e5cfc5ba2.jpg' }}
         />
         <Text style={styles.nombre}>Mariana T. Burbano</Text>
         <Text style={styles.rol}>ingeniería informatica</Text>
@@ -30,12 +30,12 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f2f2f2',
+    backgroundColor: '#d8dce4',
     alignItems: 'center',
     justifyContent: 'center',
   },
   card: {
-    backgroundColor: '#ffffff',
+    backgroundColor: '#3F1E77',
     borderRadius: 16,
     padding: 24,
     alignItems: 'center',
@@ -55,11 +55,11 @@ const styles = StyleSheet.create({
   nombre: {
     fontSize: 20,
     fontWeight: 'bold',
-    color: '#222',
+    color: '#BF9075',
   },
   rol: {
     fontSize: 14,
-    color: '#777',
+    color: '#d8a587',
     marginBottom: 16,
   },
   habilidadesContainer: {
@@ -69,13 +69,13 @@ const styles = StyleSheet.create({
     gap: 8,
   },
   habilidadBadge: {
-    backgroundColor: '#e6f0ff',
+    backgroundColor: '#6B4A8C',
     borderRadius: 20,
     paddingVertical: 6,
     paddingHorizontal: 12,
   },
   habilidadTexto: {
-    color: '#2563eb',
+    color: '#F0F0F2',
     fontSize: 12,
     fontWeight: '600',
   },
